@@ -19,7 +19,7 @@ from mcp.types import TextContent
 
 SSH = [r"C:\Windows\System32\OpenSSH\ssh.exe", "-F", r"C:\Users\kobus\.ssh\config",
        "-o", "BatchMode=yes", "-o", "ConnectTimeout=8"]
-REMOTE = "~/projects/document-templating-mcp"
+REMOTE = "~/projects/document-templating-mcp"  # expanded by the remote shell
 FLAGS = {"creationflags": subprocess.CREATE_NO_WINDOW} if sys.platform == "win32" else {}
 if sys.platform == "win32":
     # MCP stdio launchers deliberately pass a small environment. Windows OpenSSH
